@@ -128,6 +128,7 @@ queries/music_analysis.sql
 ## 👨‍💻 Author
 
 **Vaibhav Chandra Sati**
+
 Aspiring Data Analyst / Data Scientist
 
 ---
